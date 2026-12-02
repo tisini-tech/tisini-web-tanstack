@@ -19,7 +19,7 @@ export function getEngagementAction(
     return 'leaderboard'
   }
 
-  if (status === 'OP' && now >= startsAt) {
+  if ((status === 'OP' || status === 'LV') && now >= startsAt) {
     return 'play'
   }
 
